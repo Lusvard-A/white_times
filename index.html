@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,400&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-primary": "#ffffff", "ivory-linen": "#FDFCFA", "blush-silk": "#EAD7CE", "inverse-surface": "#31302d", "inverse-primary": "#e6c093", "surface-container-highest": "#e6e2dd", "sepia-charcoal": "#42362E", "gold-leaf": "#D8B467", "primary-fixed": "#ffddb6", "on-secondary-container": "#795e38", "tertiary": "#7b4f46", "tertiary-fixed-dim": "#f3b9ad", "primary-container": "#8c6d46", "on-primary-container": "#fff8f4", "surface-container-lowest": "#ffffff", "on-background": "#1c1c19", "on-tertiary-fixed-variant": "#653c33", "on-tertiary-container": "#fff8f6", "secondary": "#745a34", "surface-variant": "#e6e2dd", "on-surface": "#1c1c19", "inverse-on-surface": "#f4f0eb", "on-primary-fixed-variant": "#5c421f", "error": "#ba1a1a", "secondary-fixed": "#ffddb2", "on-surface-variant": "#4e453b", "on-tertiary": "#ffffff", "outline-variant": "#d2c4b7", "surface": "#fdf9f4", "on-secondary-fixed-variant": "#5a421f", "surface-container": "#f1ede8", "background": "#fdf9f4", "surface-container-low": "#f7f3ee", "surface-tint": "#765934", "surface-container-high": "#ebe8e3", "primary-fixed-dim": "#e6c093", "on-error-container": "#93000a", "on-tertiary-fixed": "#31120c", "on-primary-fixed": "#2a1800", "candle-glow": "#F7E8D0", "outline": "#80756a", "surface-dim": "#ddd9d5", "primary": "#715530", "tertiary-fixed": "#ffdad3", "secondary-container": "#fedaaa", "on-error": "#ffffff", "on-secondary": "#ffffff", "sepia-deep": "#2A211B", "tertiary-container": "#96675d", "on-secondary-fixed": "#291800", "surface-bright": "#fdf9f4", "french-lace": "#F4EDE4", "error-container": "#ffdad6", "secondary-fixed-dim": "#e4c193" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-sm": "0.5rem", "gutter": "1.5rem", "space-xs": "0.25rem", "space-md": "1rem", "margin": "4rem", "space-xxl": "5.5rem", "space-xl": "3.5rem", "space-lg": "2rem", "margin-mobile": "1.25rem", "gutter-mobile": "1rem" }, "fontFamily": { "headline-md": ["Playfair Display"], "headline-lg": ["Playfair Display"], "title-md": ["Playfair Display"], "label-sm": ["Montserrat"], "body-lg": ["Montserrat"], "headline-lg-mobile": ["Playfair Display"], "display-lg": ["Playfair Display"], "headline-sm": ["Playfair Display"], "label-md": ["Montserrat"], "label-lg": ["Montserrat"], "body-md": ["Montserrat"], "display-lg-mobile": ["Playfair Display"], "body-sm": ["Montserrat"] }, "fontSize": { "headline-md": ["28px", { "lineHeight": "36px", "fontWeight": "500" }], "headline-lg": ["40px", { "lineHeight": "50px", "letterSpacing": "-0.01em", "fontWeight": "400" }], "title-md": ["18px", { "lineHeight": "26px", "letterSpacing": "0.02em", "fontWeight": "500" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.22em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "300" }], "headline-lg-mobile": ["30px", { "lineHeight": "40px", "letterSpacing": "0em", "fontWeight": "400" }], "display-lg": ["56px", { "lineHeight": "68px", "letterSpacing": "-0.02em", "fontWeight": "400" }], "headline-sm": ["22px", { "lineHeight": "30px", "fontWeight": "600" }], "label-md": ["11px", { "lineHeight": "16px", "letterSpacing": "0.18em", "fontWeight": "600" }], "label-lg": ["13px", { "lineHeight": "18px", "letterSpacing": "0.14em", "fontWeight": "500" }], "body-md": ["14px", { "lineHeight": "24px", "letterSpacing": "0.02em", "fontWeight": "400" }], "display-lg-mobile": ["38px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "400" }], "body-sm": ["12px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "400" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-candle-glow selection:text-sepia-deep"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-md shadow-[0_1px_8px_rgba(66,54,46,0.05)] transition-all duration-300"><div class="h-20 w-full max-w-[1380px] mx-auto px-gutter-mobile lg:px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md shrink-0"><img alt="White Times Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBvQnk8PT-1-AS-pQLl7JLGWeNRX7uW3TykEW5it_GyGJGcA3-8_c2par_7M6a1cfTY6fANQQPdlIzu1Aaq7-pk2ENJKrbmh5pjT1Xo7O7dnH8ozZ-UTwux1UjLI6WvZEu2Gw2Chh6eZCwY6IF99vWI-FbmUeji02pokfhxgm7YI6fL3x0MXwx29G0mK8kOhwSIhVbNOOOj3AYkasiiLcjYgnNOSpW5OrZkHn44LjyRCQ"/><a class="flex flex-col" data-path="home" href="#"><span class="font-title-md text-title-md tracking-wider text-sepia-deep uppercase font-normal">White Times</span><span class="font-label-sm text-label-sm text-secondary tracking-[0.28em] uppercase -mt-1">Atelier &amp; Studio</span></a></div><nav class="hidden xl:flex items-center gap-space-lg" data-active-classes="text-primary font-semibold"><a class="font-label-md text-label-md uppercase tracking-[0.2em] text-on-surface-variant hover:text-primary transition-colors py-1" data-path="design" href="#">Design</a><a class="font-label-md text-label-md uppercase tracking-[0.2em] text-on-surface-variant hover:text-primary transition-colors py-1" data-path="weddings" href="#">Weddings</a><a class="font-label-md text-label-md uppercase tracking-[0.2em] text-on-surface-variant hover:text-primary transition-colors py-1" data-path="photoshoot" href="#">Photoshoot</a><a class="font-label-md text-label-md uppercase tracking-[0.2em] text-on-surface-variant hover:text-primary transition-colors py-1" data-path="party-time" href="#">Party Time</a><a class="font-label-md text-label-md uppercase tracking-[0.2em] text-on-surface-variant hover:text-primary transition-colors py-1" data-path="menu" href="#">Menu</a><a class="font-label-md text-label-md uppercase tracking-[0.2em] text-on-surface-variant hover:text-primary transition-colors py-1" data-path="our-guests" href="#">Our Guests</a><a class="font-label-md text-label-md uppercase tracking-[0.2em] text-on-surface-variant hover:text-primary transition-colors py-1" data-path="gallery" href="#">Gallery</a></nav><div class="flex items-center gap-space-md shrink-0"><a class="hidden sm:inline-flex items-center justify-center px-space-md py-space-sm font-label-md text-label-md uppercase tracking-[0.16em] text-primary bg-transparent hover:bg-candle-glow/40 transition-colors duration-300 rounded" data-path="reserve" href="#">Reserve</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full">
+<!-- Hero Section -->
+<section class="relative w-full overflow-hidden bg-surface-container-low py-space-xl lg:py-space-xxl px-gutter-mobile lg:px-margin">
+<div class="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter lg:gap-space-xl items-center">
+<!-- Text Editorial Column -->
+<div class="lg:col-span-6 space-y-space-md z-10">
+<div class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-candle-glow/40 text-primary">
+<span class="material-symbols-outlined text-[16px]">flare</span>
+<span class="font-label-sm text-label-sm uppercase tracking-[0.24em]">Atelier &amp; Private Haven</span>
+</div>
+<h1 class="font-display-lg text-display-lg-mobile lg:text-display-lg text-sepia-deep tracking-tight font-normal leading-[1.15]">
+          Moments Crafted in <span class="italic font-normal font-display-lg text-primary">Golden Light</span> &amp; Delicate Lace
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl font-light">
+          An intimate sanctuary for heirloom weddings, sensory banquets, artful editorial photoshoots, and heartfelt celebrations framed in antique romance.
+        </p>
+<div class="pt-space-sm flex flex-wrap items-center gap-space-md">
+<a class="inline-flex items-center gap-space-xs px-space-lg py-space-sm bg-sepia-deep text-ivory-linen rounded font-label-md text-label-md uppercase tracking-[0.18em] shadow-md hover:bg-primary transition-all duration-300" href="#services">
+<span>Explore Our Services</span>
+<span class="material-symbols-outlined text-[18px]">north_east</span>
+</a>
+<a class="inline-flex items-center gap-space-xs px-space-lg py-space-sm bg-transparent hover:bg-candle-glow/40 text-secondary rounded font-label-md text-label-md uppercase tracking-[0.18em] transition-all duration-300" href="#gallery">
+<span class="material-symbols-outlined text-[18px]">photo_camera</span>
+<span>View Gallery</span>
+</a>
+</div>
+<div class="pt-space-lg grid grid-cols-3 gap-gutter max-w-md">
+<div class="space-y-1">
+<span class="font-headline-md text-headline-md text-sepia-deep block font-normal">1890s</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-outline">Vintage Charm</span>
+</div>
+<div class="space-y-1">
+<span class="font-headline-md text-headline-md text-sepia-deep block font-normal">100%</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-outline">Bespoke Design</span>
+</div>
+<div class="space-y-1">
+<span class="font-headline-md text-headline-md text-sepia-deep block font-normal">120</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-outline">Intimate Guests</span>
+</div>
+</div>
+</div>
+<!-- Hero Visual Dual Collage -->
+<div class="lg:col-span-6 relative mt-space-md lg:mt-0">
+<div class="relative w-full aspect-[4/5] sm:aspect-[6/5] lg:aspect-[4/5] max-w-lg mx-auto">
+<!-- Main Ambient Chandelier Frame -->
+<div class="absolute inset-y-0 right-0 w-4/5 h-[88%] rounded-xl overflow-hidden shadow-xl bg-surface-container-high">
+<img alt="Ornate crystal chandelier in warm amber tones" class="w-full h-full object-cover object-center scale-105 hover:scale-100 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIDVzHNMQTfe-kkvxwsL_vVVqgPOK1hlhK2k2lZxiqb-S_WfQX2QakToasbxoMpK80kOb5uiqBwUqByDy1eUU-7TeRSyhyTx2HKu4kdRL5zOB6Zksg34HuP1a-nNri1uWttJyg8cLp6k__Y2feixhI12P_wi5fvv5f-oavACpJAHIUcxOWrmy3zkdJzk6ToL1EiNKZCt3vs9pu8Ok-QKN_0QWZyO6ZIJ2M5dJx3Jv38oM7VosKsFkp7A"/>
+<div class="absolute inset-0 bg-gradient-to-t from-sepia-deep/50 via-transparent to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 text-ivory-linen">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-candle-glow">The Grand Salon</span>
+<p class="font-title-md text-title-md italic">Lustrous Crystal &amp; Evening Glow</p>
+</div>
+</div>
+<!-- Overlapping Intimate Dinner Detail Frame -->
+<div class="absolute bottom-0 left-0 w-3/5 h-[58%] rounded-xl overflow-hidden shadow-2xl bg-surface-container ring-4 ring-surface">
+<img alt="Guest hand with heirloom ring and French lace cuff at banquet table" class="w-full h-full object-cover object-center scale-105 hover:scale-100 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuAQDj5IlfA6828kjhSIFJ_PO0iXn1E8HV5J77NyfgiOt6gWzlpIOLuuDBogGu9ImlbIWuQU1OQxUasxUVXhunEF7OaGN6M-aNGqXq1wxBp4npaKxAn2tfBCVqmk-9f-IzUhg2QIvktyRAd5OZJqbOGwq25YW3Uq2PfvuJCFmU2nFwxlwmXXRtE6kVL36bhEr6KmSZlMeIFeN_UHpgC4KPVOAT3iJYdfhpEvNrnZJVvXK4R_bSpgO5Cg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-sepia-deep/60 via-transparent to-transparent"></div>
+<div class="absolute bottom-3 left-4 text-ivory-linen">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-candle-glow">Sensory Banquets</span>
+<p class="font-body-sm text-body-sm font-light">Fine linens &amp; hand-stitched cuffs</p>
+</div>
+</div>
+<!-- Decorative Golden Badge -->
+<div class="absolute -top-4 -right-2 bg-candle-glow text-sepia-deep px-space-md py-space-xs rounded-full shadow-md flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary">auto_awesome</span>
+<span class="font-label-sm text-label-sm uppercase tracking-[0.2em] font-semibold">2026/2027 Calendar Open</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Curated Highlight Pills / Story Arc ("New Breath") -->
+<section class="w-full bg-surface py-space-lg px-gutter-mobile lg:px-margin overflow-x-auto">
+<div class="max-w-[1380px] mx-auto flex items-center justify-between gap-gutter flex-nowrap pb-2">
+<div class="shrink-0 flex items-center gap-space-xs text-primary">
+<span class="font-label-md text-label-md uppercase tracking-[0.24em] font-semibold">Curated Stories</span>
+<span class="material-symbols-outlined text-[18px]">arrow_right_alt</span>
+</div>
+<div class="flex items-center gap-space-md overflow-x-auto no-scrollbar py-1">
+<!-- Story 1 -->
+<a class="flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-french-lace hover:bg-candle-glow transition-all duration-300 group shrink-0" href="#gallery">
+<div class="w-8 h-8 rounded-full overflow-hidden shadow-inner">
+<img alt="Bride styling portrait" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUWZFSdpUq-sQwpV8zdExSEZQHeRpdeIFyXWzk_DqAOutb-tvKUS75vDsl6GLXclRjUYz1dWtLxp5O8I9IVVIkVVGq7LbzNYOFKzEllcLwVj3ZBw62DJsCVksS6zaJJANygPt_8jiGWwnB8lykPK4L_jTgYdMw47akhXp-Ffd-TKTiWqNbaRLSg1zS2-Rj2JUPLeuGsoM-be3N9Ylcry3GIcO2v4sbSfVQsbxSLmPgVwXTVouKY0Qtfg"/>
+</div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-sepia-deep font-medium group-hover:text-primary">New Breath</span>
+</a>
+<!-- Story 2 -->
+<a class="flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-french-lace hover:bg-candle-glow transition-all duration-300 group shrink-0" href="#services">
+<div class="w-8 h-8 rounded-full overflow-hidden shadow-inner">
+<img alt="Gilded interior" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIDVzHNMQTfe-kkvxwsL_vVVqgPOK1hlhK2k2lZxiqb-S_WfQX2QakToasbxoMpK80kOb5uiqBwUqByDy1eUU-7TeRSyhyTx2HKu4kdRL5zOB6Zksg34HuP1a-nNri1uWttJyg8cLp6k__Y2feixhI12P_wi5fvv5f-oavACpJAHIUcxOWrmy3zkdJzk6ToL1EiNKZCt3vs9pu8Ok-QKN_0QWZyO6ZIJ2M5dJx3Jv38oM7VosKsFkp7A"/>
+</div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-sepia-deep font-medium group-hover:text-primary">Salon Chandeliers</span>
+</a>
+<!-- Story 3 -->
+<a class="flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-french-lace hover:bg-candle-glow transition-all duration-300 group shrink-0" href="#menu">
+<div class="w-8 h-8 rounded-full overflow-hidden shadow-inner">
+<img alt="Floral lamps and tableware" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQsYdHq5Ygpsv4zFZiSTb8kKg0V04UTUC2twmXZmE4ypU7z15j67YjvxiyBiF38yPdhNGJV97efra8C9e50jSLVEjKHiZoNJMAIfXrSDwFKtC9P47cTjSpJMWMh4X-JTBkQiiRzsWiazAEYzdPuXOljyIK9YcG1sxM8cUgg4R2oOcyz_saEykRC823xK_d5YwXKCzs8peLRfEMVtxbAIIQ7ggv6llb7v-SR2Da0raMIJ0W0GXvs9KgFQ"/>
+</div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-sepia-deep font-medium group-hover:text-primary">Candlelit Tables</span>
+</a>
+<!-- Story 4 -->
+<a class="flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-french-lace hover:bg-candle-glow transition-all duration-300 group shrink-0" href="#guests">
+<div class="w-8 h-8 rounded-full overflow-hidden shadow-inner">
+<img alt="Guest moments" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuAQDj5IlfA6828kjhSIFJ_PO0iXn1E8HV5J77NyfgiOt6gWzlpIOLuuDBogGu9ImlbIWuQU1OQxUasxUVXhunEF7OaGN6M-aNGqXq1wxBp4npaKxAn2tfBCVqmk-9f-IzUhg2QIvktyRAd5OZJqbOGwq25YW3Uq2PfvuJCFmU2nFwxlwmXXRtE6kVL36bhEr6KmSZlMeIFeN_UHpgC4KPVOAT3iJYdfhpEvNrnZJVvXK4R_bSpgO5Cg"/>
+</div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-sepia-deep font-medium group-hover:text-primary">Heirloom Bonds</span>
+</a>
+<!-- Story 5 -->
+<a class="flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-blush-silk/40 hover:bg-blush-silk transition-all duration-300 group shrink-0" href="#inquiry">
+<span class="material-symbols-outlined text-[18px] text-tertiary">calendar_today</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-tertiary font-medium">Bespoke Inquiry</span>
+</a>
+</div>
+<div class="shrink-0 hidden md:flex items-center gap-1 text-outline">
+<span class="material-symbols-outlined text-[16px]">touch_app</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest">Swipe for journals</span>
+</div>
+</div>
+</section>
+<!-- Section 2: Core Atelier Services -->
+<section class="w-full bg-surface-container-low py-space-xxl px-gutter-mobile lg:px-margin" id="services">
+<div class="max-w-[1380px] mx-auto space-y-space-xl">
+<!-- Section Header -->
+<div class="text-center max-w-2xl mx-auto space-y-space-xs">
+<span class="font-label-md text-label-md uppercase tracking-[0.26em] text-primary">Unrivaled Devotion</span>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-sepia-deep font-normal">
+          Bespoke Atelier Offerings
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant font-light">
+          Every celebration is composed like an antique symphony: gentle lighting, delicate textures, and sensory warmth tailored to your rare milestone.
+        </p>
+</div>
+<!-- Services Grid: 4 Asymmetrical Pillars -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Service 1: Weddings -->
+<div class="group flex flex-col bg-surface rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500">
+<div class="relative w-full aspect-[4/5] overflow-hidden bg-surface-container">
+<img alt="Bride with back to camera wearing French lace gown and pearl choker" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUWZFSdpUq-sQwpV8zdExSEZQHeRpdeIFyXWzk_DqAOutb-tvKUS75vDsl6GLXclRjUYz1dWtLxp5O8I9IVVIkVVGq7LbzNYOFKzEllcLwVj3ZBw62DJsCVksS6zaJJANygPt_8jiGWwnB8lykPK4L_jTgYdMw47akhXp-Ffd-TKTiWqNbaRLSg1zS2-Rj2JUPLeuGsoM-be3N9Ylcry3GIcO2v4sbSfVQsbxSLmPgVwXTVouKY0Qtfg"/>
+<div class="absolute top-4 left-4 bg-surface/90 backdrop-blur-sm px-space-sm py-1 rounded text-primary font-label-sm text-label-sm uppercase tracking-widest">
+              Signature
+            </div>
+</div>
+<div class="p-space-lg flex-1 flex flex-col justify-between space-y-space-md">
+<div class="space-y-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary">01 / Vows</span>
+<h3 class="font-headline-sm text-headline-sm text-sepia-deep font-normal">Weddings &amp; Vows</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light">
+                Tailored ceremony styling, antique floral pergolas, and poetic vows bathed in golden-hour amber. Full event curation from bridal suite to midnight send-off.
+              </p>
+</div>
+<a class="inline-flex items-center gap-1 font-label-sm text-label-sm uppercase tracking-[0.2em] text-primary group-hover:text-sepia-deep transition-colors" href="#inquiry">
+<span>Explore Nuptials</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Service 2: Photoshoot -->
+<div class="group flex flex-col bg-surface rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500">
+<div class="relative w-full aspect-[4/5] overflow-hidden bg-surface-container">
+<img alt="Antique crystal chandelier hanging from French ceiling" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIDVzHNMQTfe-kkvxwsL_vVVqgPOK1hlhK2k2lZxiqb-S_WfQX2QakToasbxoMpK80kOb5uiqBwUqByDy1eUU-7TeRSyhyTx2HKu4kdRL5zOB6Zksg34HuP1a-nNri1uWttJyg8cLp6k__Y2feixhI12P_wi5fvv5f-oavACpJAHIUcxOWrmy3zkdJzk6ToL1EiNKZCt3vs9pu8Ok-QKN_0QWZyO6ZIJ2M5dJx3Jv38oM7VosKsFkp7A"/>
+<div class="absolute top-4 left-4 bg-surface/90 backdrop-blur-sm px-space-sm py-1 rounded text-primary font-label-sm text-label-sm uppercase tracking-widest">
+              Studio
+            </div>
+</div>
+<div class="p-space-lg flex-1 flex flex-col justify-between space-y-space-md">
+<div class="space-y-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary">02 / Studio</span>
+<h3 class="font-headline-sm text-headline-sm text-sepia-deep font-normal">Photoshoot Sessions</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light">
+                Editorial bridal portraits, fine jewelry campaigns, and cinematic couple archives framed by antique gold-leaf mirrors and vintage velvet drapes.
+              </p>
+</div>
+<a class="inline-flex items-center gap-1 font-label-sm text-label-sm uppercase tracking-[0.2em] text-primary group-hover:text-sepia-deep transition-colors" href="#inquiry">
+<span>Book the Atelier</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Service 3: Design & Styling -->
+<div class="group flex flex-col bg-surface rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500">
+<div class="relative w-full aspect-[4/5] overflow-hidden bg-surface-container">
+<img alt="Vintage table styling with fringed lamp and gold cutlery" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQsYdHq5Ygpsv4zFZiSTb8kKg0V04UTUC2twmXZmE4ypU7z15j67YjvxiyBiF38yPdhNGJV97efra8C9e50jSLVEjKHiZoNJMAIfXrSDwFKtC9P47cTjSpJMWMh4X-JTBkQiiRzsWiazAEYzdPuXOljyIK9YcG1sxM8cUgg4R2oOcyz_saEykRC823xK_d5YwXKCzs8peLRfEMVtxbAIIQ7ggv6llb7v-SR2Da0raMIJ0W0GXvs9KgFQ"/>
+<div class="absolute top-4 left-4 bg-surface/90 backdrop-blur-sm px-space-sm py-1 rounded text-primary font-label-sm text-label-sm uppercase tracking-widest">
+              Artisanal
+            </div>
+</div>
+<div class="p-space-lg flex-1 flex flex-col justify-between space-y-space-md">
+<div class="space-y-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary">03 / Artistry</span>
+<h3 class="font-headline-sm text-headline-sm text-sepia-deep font-normal">Design &amp; Scenography</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light">
+                Vintage lamp curation, hand-pressed letterpress menus, scalloped silk linens, and bespoke floral installations conceived by our master scenographer.
+              </p>
+</div>
+<a class="inline-flex items-center gap-1 font-label-sm text-label-sm uppercase tracking-[0.2em] text-primary group-hover:text-sepia-deep transition-colors" href="#inquiry">
+<span>View Portfolio</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Service 4: Party Time & Intimate Banquets -->
+<div class="group flex flex-col bg-surface rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500">
+<div class="relative w-full aspect-[4/5] overflow-hidden bg-surface-container">
+<img alt="Guest hand resting near table setting at celebratory banquet" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuAQDj5IlfA6828kjhSIFJ_PO0iXn1E8HV5J77NyfgiOt6gWzlpIOLuuDBogGu9ImlbIWuQU1OQxUasxUVXhunEF7OaGN6M-aNGqXq1wxBp4npaKxAn2tfBCVqmk-9f-IzUhg2QIvktyRAd5OZJqbOGwq25YW3Uq2PfvuJCFmU2nFwxlwmXXRtE6kVL36bhEr6KmSZlMeIFeN_UHpgC4KPVOAT3iJYdfhpEvNrnZJVvXK4R_bSpgO5Cg"/>
+<div class="absolute top-4 left-4 bg-surface/90 backdrop-blur-sm px-space-sm py-1 rounded text-primary font-label-sm text-label-sm uppercase tracking-widest">
+              Celebration
+            </div>
+</div>
+<div class="p-space-lg flex-1 flex flex-col justify-between space-y-space-md">
+<div class="space-y-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary">04 / Soirée</span>
+<h3 class="font-headline-sm text-headline-sm text-sepia-deep font-normal">Party Time &amp; Banquets</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light">
+                Private birthdays, intimate anniversary dinners, and celebratory galas with acoustic live melodies, custom wine flights, and sensory culinary courses.
+              </p>
+</div>
+<a class="inline-flex items-center gap-1 font-label-sm text-label-sm uppercase tracking-[0.2em] text-primary group-hover:text-sepia-deep transition-colors" href="#inquiry">
+<span>Host a Gathering</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: The Sensory Menu & Gastronomic Preview -->
+<section class="w-full bg-surface py-space-xxl px-gutter-mobile lg:px-margin" id="menu">
+<div class="max-w-[1380px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter lg:gap-space-xl items-center">
+<!-- Visual Column: Vintage Table Scenography -->
+<div class="lg:col-span-5 relative order-2 lg:order-1">
+<div class="rounded-xl overflow-hidden shadow-xl bg-surface-container aspect-[3/4] relative">
+<img alt="Vintage French lamp on banquet table surrounded by yellow florals and candle glow" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQsYdHq5Ygpsv4zFZiSTb8kKg0V04UTUC2twmXZmE4ypU7z15j67YjvxiyBiF38yPdhNGJV97efra8C9e50jSLVEjKHiZoNJMAIfXrSDwFKtC9P47cTjSpJMWMh4X-JTBkQiiRzsWiazAEYzdPuXOljyIK9YcG1sxM8cUgg4R2oOcyz_saEykRC823xK_d5YwXKCzs8peLRfEMVtxbAIIQ7ggv6llb7v-SR2Da0raMIJ0W0GXvs9KgFQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-sepia-deep/70 via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6 right-6 text-ivory-linen space-y-1">
+<span class="font-label-sm text-label-sm uppercase tracking-[0.22em] text-candle-glow">Haute Banqueting</span>
+<h4 class="font-title-md text-title-md">L'Art de la Table</h4>
+<p class="font-body-sm text-body-sm text-surface-container-high font-light">
+              Each dish paired with biodynamic reserve vintages and served on hand-thrown ceramic ware.
+            </p>
+</div>
+</div>
+<div class="hidden sm:block absolute -bottom-6 -right-6 bg-candle-glow p-space-md rounded-xl shadow-lg max-w-[200px] text-sepia-deep">
+<span class="material-symbols-outlined text-primary text-[28px]">wine_bar</span>
+<p class="font-body-sm text-body-sm font-medium pt-1">Cellared Grand Crus &amp; Hand-cut crystal flutes</p>
+</div>
+</div>
+<!-- Menu Editorial Column -->
+<div class="lg:col-span-7 space-y-space-lg order-1 lg:order-2">
+<div class="space-y-space-xs">
+<span class="font-label-md text-label-md uppercase tracking-[0.24em] text-primary">Sensory Indulgence</span>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-sepia-deep font-normal">
+            The Autumn &amp; Winter Tasting Menu
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant font-light">
+            Created in collaboration with regional artisans, our salon menus evoke pastoral France and candlelit celebrations.
+          </p>
+</div>
+<!-- Menu Courses List -->
+<div class="space-y-space-md pt-space-xs">
+<!-- Dish 1 -->
+<div class="p-space-md rounded-lg bg-surface-container-low hover:bg-candle-glow/30 transition-colors">
+<div class="flex items-baseline justify-between">
+<h4 class="font-title-md text-title-md text-sepia-deep">Velouté de Châtaignes &amp; Truffe Noire</h4>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Premier</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light mt-1">
+              Roasted Périgord chestnuts, winter black truffle foam, micro brioche infused with aged cultured butter.
+            </p>
+<span class="font-label-sm text-label-sm text-primary tracking-wider italic block mt-1">Pairing: Champagne Blanc de Blancs Extra Brut</span>
+</div>
+<!-- Dish 2 -->
+<div class="p-space-md rounded-lg bg-surface-container-low hover:bg-candle-glow/30 transition-colors">
+<div class="flex items-baseline justify-between">
+<h4 class="font-title-md text-title-md text-sepia-deep">Filet de Bar Sauvage en Croûte d'Herbes</h4>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Deuxième</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light mt-1">
+              Wild line-caught sea bass, crushed sunchoke purée, saffron velouté, and heirloom baby leeks.
+            </p>
+<span class="font-label-sm text-label-sm text-primary tracking-wider italic block mt-1">Pairing: Meursault Domaine du Pavillon 2020</span>
+</div>
+<!-- Dish 3 -->
+<div class="p-space-md rounded-lg bg-surface-container-low hover:bg-candle-glow/30 transition-colors">
+<div class="flex items-baseline justify-between">
+<h4 class="font-title-md text-title-md text-sepia-deep">Canard Confit aux Figues Sauvages</h4>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Plat Principal</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light mt-1">
+              Spiced duck breast, caramelized black mission figs, parsnip silk, and reduced port reduction with lavender.
+            </p>
+<span class="font-label-sm text-label-sm text-primary tracking-wider italic block mt-1">Pairing: Châteauneuf-du-Pape Rouge 2018</span>
+</div>
+<!-- Dish 4 -->
+<div class="p-space-md rounded-lg bg-surface-container-low hover:bg-candle-glow/30 transition-colors">
+<div class="flex items-baseline justify-between">
+<h4 class="font-title-md text-title-md text-sepia-deep">Millefeuille Croustillant à la Vanille de Tahiti</h4>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Dessert</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-light mt-1">
+              Caramelized puff pastry, silky Tahitian vanilla bean diplomat cream, spun amber sugar, and edible golden leaf.
+            </p>
+<span class="font-label-sm text-label-sm text-primary tracking-wider italic block mt-1">Pairing: Sauternes Château Guiraud</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+<a class="inline-flex items-center gap-2 px-space-lg py-space-sm bg-primary text-on-primary rounded font-label-md text-label-md uppercase tracking-[0.16em] hover:bg-sepia-deep transition-colors shadow" href="#inquiry">
+<span class="material-symbols-outlined text-[18px]">restaurant_menu</span>
+<span>Request Bespoke Banquet Tasting</span>
+</a>
+<span class="font-body-sm text-body-sm text-outline italic">Plant-based &amp; tailored dietary courses crafted upon request.</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Our Honored Guests & Testimonials -->
+<section class="w-full bg-surface-container-low py-space-xxl px-gutter-mobile lg:px-margin" id="guests">
+<div class="max-w-[1380px] mx-auto space-y-space-xl">
+<div class="text-center max-w-xl mx-auto space-y-space-xs">
+<span class="font-label-md text-label-md uppercase tracking-[0.24em] text-primary">Cherished Memories</span>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-sepia-deep font-normal">
+          For Our Honored Guests
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant font-light">
+          Words shared by those who entrusted their dearest celebrations to White Times Atelier.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Review 1 -->
+<div class="bg-surface p-space-xl rounded-xl shadow-sm flex flex-col justify-between space-y-space-md">
+<div class="space-y-space-sm">
+<div class="flex text-gold-leaf">
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+</div>
+<p class="font-title-md text-title-md italic text-sepia-deep font-normal">
+              “Stepping into the salon felt like walking straight into a classical painting. The warm glow of the lamps, the lace accents, and the quiet reverence made our vows transcend time.”
+            </p>
+</div>
+<div class="pt-space-sm flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full overflow-hidden shrink-0 bg-surface-container">
+<img alt="Camille and Alexandre" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUWZFSdpUq-sQwpV8zdExSEZQHeRpdeIFyXWzk_DqAOutb-tvKUS75vDsl6GLXclRjUYz1dWtLxp5O8I9IVVIkVVGq7LbzNYOFKzEllcLwVj3ZBw62DJsCVksS6zaJJANygPt_8jiGWwnB8lykPK4L_jTgYdMw47akhXp-Ffd-TKTiWqNbaRLSg1zS2-Rj2JUPLeuGsoM-be3N9Ylcry3GIcO2v4sbSfVQsbxSLmPgVwXTVouKY0Qtfg"/>
+</div>
+<div>
+<h4 class="font-label-md text-label-md uppercase tracking-wider text-sepia-deep font-semibold">Camille &amp; Alexandre</h4>
+<p class="font-body-sm text-body-sm text-outline">Intimate Wedding • September 2024</p>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-surface p-space-xl rounded-xl shadow-sm flex flex-col justify-between space-y-space-md">
+<div class="space-y-space-sm">
+<div class="flex text-gold-leaf">
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+</div>
+<p class="font-title-md text-title-md italic text-sepia-deep font-normal">
+              “We staged our fine jewelry campaign under the antique chandeliers. The light quality is unmatched anywhere in Paris. Every frame looked effortlessly editorial.”
+            </p>
+</div>
+<div class="pt-space-sm flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full overflow-hidden shrink-0 bg-surface-container">
+<img alt="Éléonore Laurent" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIDVzHNMQTfe-kkvxwsL_vVVqgPOK1hlhK2k2lZxiqb-S_WfQX2QakToasbxoMpK80kOb5uiqBwUqByDy1eUU-7TeRSyhyTx2HKu4kdRL5zOB6Zksg34HuP1a-nNri1uWttJyg8cLp6k__Y2feixhI12P_wi5fvv5f-oavACpJAHIUcxOWrmy3zkdJzk6ToL1EiNKZCt3vs9pu8Ok-QKN_0QWZyO6ZIJ2M5dJx3Jv38oM7VosKsFkp7A"/>
+</div>
+<div>
+<h4 class="font-label-md text-label-md uppercase tracking-wider text-sepia-deep font-semibold">Éléonore Laurent</h4>
+<p class="font-body-sm text-body-sm text-outline">Creative Director, Maison Vaneau</p>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="bg-surface p-space-xl rounded-xl shadow-sm flex flex-col justify-between space-y-space-md">
+<div class="space-y-space-sm">
+<div class="flex text-gold-leaf">
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+</div>
+<p class="font-title-md text-title-md italic text-sepia-deep font-normal">
+              “Hosting our 40th anniversary dinner at White Times was pure enchantment. The banquet table styling with antique lamps left all 30 guests utterly speechless.”
+            </p>
+</div>
+<div class="pt-space-sm flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full overflow-hidden shrink-0 bg-surface-container">
+<img alt="Henrik and Margot" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuAQDj5IlfA6828kjhSIFJ_PO0iXn1E8HV5J77NyfgiOt6gWzlpIOLuuDBogGu9ImlbIWuQU1OQxUasxUVXhunEF7OaGN6M-aNGqXq1wxBp4npaKxAn2tfBCVqmk-9f-IzUhg2QIvktyRAd5OZJqbOGwq25YW3Uq2PfvuJCFmU2nFwxlwmXXRtE6kVL36bhEr6KmSZlMeIFeN_UHpgC4KPVOAT3iJYdfhpEvNrnZJVvXK4R_bSpgO5Cg"/>
+</div>
+<div>
+<h4 class="font-label-md text-label-md uppercase tracking-wider text-sepia-deep font-semibold">Henrik &amp; Margot Lind</h4>
+<p class="font-body-sm text-body-sm text-outline">Private Dinner • November 2024</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: Gallery & Atmosphere Mosaic -->
+<section class="w-full bg-surface py-space-xxl px-gutter-mobile lg:px-margin" id="gallery">
+<div class="max-w-[1380px] mx-auto space-y-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="space-y-space-xs">
+<span class="font-label-md text-label-md uppercase tracking-[0.24em] text-primary">Visual Journal</span>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-sepia-deep font-normal">
+            Moments from the Atelier
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant font-light max-w-lg">
+            A glimpse into the delicate folds of fabric, shimmering crystal refractions, and romantic evenings in our sanctuary.
+          </p>
+</div>
+<a class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-french-lace hover:bg-candle-glow text-sepia-deep font-label-md text-label-md uppercase tracking-wider transition-colors shrink-0" href="https://instagram.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px] text-primary">photo_camera</span>
+<span>@white_times</span>
+</a>
+</div>
+<!-- Editorial Mosaic Grid using user imagery -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-gutter items-stretch">
+<!-- Large Left Portrait (5 cols) -->
+<div class="lg:col-span-5 rounded-xl overflow-hidden shadow-md group relative min-h-[420px] bg-surface-container">
+<img alt="Gown detail and lace choker from back angle" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUWZFSdpUq-sQwpV8zdExSEZQHeRpdeIFyXWzk_DqAOutb-tvKUS75vDsl6GLXclRjUYz1dWtLxp5O8I9IVVIkVVGq7LbzNYOFKzEllcLwVj3ZBw62DJsCVksS6zaJJANygPt_8jiGWwnB8lykPK4L_jTgYdMw47akhXp-Ffd-TKTiWqNbaRLSg1zS2-Rj2JUPLeuGsoM-be3N9Ylcry3GIcO2v4sbSfVQsbxSLmPgVwXTVouKY0Qtfg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-sepia-deep/70 via-transparent to-transparent opacity-80 group-hover:opacity-90 transition-opacity"></div>
+<div class="absolute bottom-6 left-6 text-ivory-linen">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-candle-glow">Bridal Elegance</span>
+<p class="font-title-md text-title-md">Antique Choker &amp; French Lace Gown</p>
+</div>
+</div>
+<!-- Right Stacked 7 cols (Split into 2 rows) -->
+<div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter">
+<!-- Detail: Banquet setting with lace cuff -->
+<div class="rounded-xl overflow-hidden shadow-md group relative min-h-[260px] bg-surface-container">
+<img alt="Guest wearing delicate lace sleeve resting on tablecloth" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuAQDj5IlfA6828kjhSIFJ_PO0iXn1E8HV5J77NyfgiOt6gWzlpIOLuuDBogGu9ImlbIWuQU1OQxUasxUVXhunEF7OaGN6M-aNGqXq1wxBp4npaKxAn2tfBCVqmk-9f-IzUhg2QIvktyRAd5OZJqbOGwq25YW3Uq2PfvuJCFmU2nFwxlwmXXRtE6kVL36bhEr6KmSZlMeIFeN_UHpgC4KPVOAT3iJYdfhpEvNrnZJVvXK4R_bSpgO5Cg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-sepia-deep/60 via-transparent to-transparent opacity-70 group-hover:opacity-90 transition-opacity"></div>
+<div class="absolute bottom-4 left-4 text-ivory-linen">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-candle-glow">Tactile Romance</span>
+<p class="font-body-md text-body-md font-medium">Fine Linen &amp; Gemstones</p>
+</div>
+</div>
+<!-- Detail: Table floral lamp -->
+<div class="rounded-xl overflow-hidden shadow-md group relative min-h-[260px] bg-surface-container">
+<img alt="Vintage table lamp with yellow blossoms in salon" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQsYdHq5Ygpsv4zFZiSTb8kKg0V04UTUC2twmXZmE4ypU7z15j67YjvxiyBiF38yPdhNGJV97efra8C9e50jSLVEjKHiZoNJMAIfXrSDwFKtC9P47cTjSpJMWMh4X-JTBkQiiRzsWiazAEYzdPuXOljyIK9YcG1sxM8cUgg4R2oOcyz_saEykRC823xK_d5YwXKCzs8peLRfEMVtxbAIIQ7ggv6llb7v-SR2Da0raMIJ0W0GXvs9KgFQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-sepia-deep/60 via-transparent to-transparent opacity-70 group-hover:opacity-90 transition-opacity"></div>
+<div class="absolute bottom-4 left-4 text-ivory-linen">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-candle-glow">Ambiance</span>
+<p class="font-body-md text-body-md font-medium">Lampshade Fringes &amp; Dahlias</p>
+</div>
+</div>
+<!-- Wide Chandelier Detail span 2 -->
+<div class="sm:col-span-2 rounded-xl overflow-hidden shadow-md group relative min-h-[220px] bg-surface-container">
+<img alt="Gilded chandelier illuminated with soft candle light" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIDVzHNMQTfe-kkvxwsL_vVVqgPOK1hlhK2k2lZxiqb-S_WfQX2QakToasbxoMpK80kOb5uiqBwUqByDy1eUU-7TeRSyhyTx2HKu4kdRL5zOB6Zksg34HuP1a-nNri1uWttJyg8cLp6k__Y2feixhI12P_wi5fvv5f-oavACpJAHIUcxOWrmy3zkdJzk6ToL1EiNKZCt3vs9pu8Ok-QKN_0QWZyO6ZIJ2M5dJx3Jv38oM7VosKsFkp7A"/>
+<div class="absolute inset-0 bg-gradient-to-t from-sepia-deep/70 via-transparent to-transparent opacity-70 group-hover:opacity-90 transition-opacity"></div>
+<div class="absolute bottom-4 left-6 text-ivory-linen flex items-end justify-between right-6">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-candle-glow">The Ballroom</span>
+<p class="font-title-md text-title-md">Murano &amp; Bohemian Crystal Cascades</p>
+</div>
+<span class="material-symbols-outlined text-[24px] text-candle-glow">fullscreen</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 6: Inquiry, Reservation & Salon Appointment -->
+<section class="w-full bg-surface-container-high py-space-xxl px-gutter-mobile lg:px-margin" id="inquiry">
+<div class="max-w-[1100px] mx-auto bg-surface p-space-lg lg:p-space-xxl rounded-xl shadow-xl space-y-space-xl">
+<div class="text-center max-w-xl mx-auto space-y-space-xs">
+<span class="font-label-md text-label-md uppercase tracking-[0.26em] text-primary">Begin the Story</span>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-sepia-deep font-normal">
+          Inquire for 2026 &amp; 2027 Dates
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant font-light">
+          We accept a restricted number of private celebrations each season to preserve absolute intimacy and artisanal perfection.
+        </p>
+</div>
+<!-- Booking Form -->
+<form class="space-y-space-lg" onsubmit="event.preventDefault(); alert('Merci. Our atelier concierge will contact you within 24 hours.');">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+<!-- Full Name -->
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant font-semibold">Your Names / Host</label>
+<input class="w-full bg-surface-container-low px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:ring-1 focus:ring-primary" placeholder="e.g. Camille Laurent &amp; Marc Moreau" required="" type="text"/>
+</div>
+<!-- Email -->
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant font-semibold">Email Address</label>
+<input class="w-full bg-surface-container-low px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:ring-1 focus:ring-primary" placeholder="e.g. marc@example.fr" required="" type="email"/>
+</div>
+<!-- Celebration Type -->
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant font-semibold">Celebration Type</label>
+<select class="w-full bg-surface-container-low px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface focus:outline-none focus:ring-1 focus:ring-primary">
+<option>Bespoke Heirloom Wedding</option>
+<option>Editorial / Bridal Photoshoot</option>
+<option>Private Tasting Banquet &amp; Party Time</option>
+<option>Design &amp; Styling Consultation</option>
+</select>
+</div>
+<!-- Expected Date & Guest Count -->
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant font-semibold">Estimated Date</label>
+<input class="w-full bg-surface-container-low px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface focus:outline-none focus:ring-1 focus:ring-primary" type="date"/>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant font-semibold">Guests</label>
+<select class="w-full bg-surface-container-low px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface focus:outline-none focus:ring-1 focus:ring-primary">
+<option>Intimate (Under 30)</option>
+<option>Salon (30 – 75)</option>
+<option>Grand Gathering (75 – 120)</option>
+</select>
+</div>
+</div>
+</div>
+<!-- Vision / Notes -->
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant font-semibold">Your Vision &amp; Notes</label>
+<textarea class="w-full bg-surface-container-low p-space-md rounded font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:ring-1 focus:ring-primary" placeholder="Tell us about your desired aesthetic, musical tastes, or floral dreams..." rows="4"></textarea>
+</div>
+<!-- Submit Button -->
+<div class="text-center pt-space-xs">
+<button class="inline-flex items-center gap-space-xs px-space-xl py-space-md bg-sepia-deep hover:bg-primary text-ivory-linen rounded font-label-md text-label-md uppercase tracking-[0.2em] transition-all duration-300 shadow-lg" type="submit">
+<span>Send Private Inscription</span>
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+<p class="font-label-sm text-label-sm text-outline uppercase tracking-wider mt-3">Discretion &amp; bespoke hospitality assured.</p>
+</div>
+</form>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface-container-low transition-colors"><div class="w-full max-w-[1380px] mx-auto px-gutter-mobile lg:px-margin pt-space-xxl pb-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter lg:gap-space-xl"><div class="lg:col-span-4 space-y-space-md"><span class="font-headline-sm text-headline-sm text-sepia-deep tracking-wide font-normal">White Times</span><p class="font-body-sm text-body-sm text-on-surface-variant max-w-sm">An intimate sanctuary for heirloom weddings, sensory banquets, and timeless visual memories framed in antique romance.</p><div class="pt-space-xs"><span class="font-label-sm text-label-sm uppercase tracking-[0.2em] text-secondary">Atelier &amp; Private Grounds</span></div></div><div class="lg:col-span-3 space-y-space-sm"><h4 class="font-label-lg text-label-lg uppercase tracking-[0.16em] text-primary">Presence &amp; Hours</h4><div class="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant"><p>74 Rue de la Dentelle, Saint-Germain</p><p>Salon &amp; Garden Pavilions</p><p class="pt-space-xs">Tue – Sun: 10:00 — 19:30</p><p>Private Evenings by Appointment</p></div></div><div class="lg:col-span-2 space-y-space-sm"><h4 class="font-label-lg text-label-lg uppercase tracking-[0.16em] text-primary">Correspondance</h4><div class="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant"><p><a class="hover:text-primary transition-colors" href="#">concierge@whitetimes.fr</a></p><p>+33 (0)1 42 68 55 00</p><p class="pt-space-xs"><a class="font-label-sm text-label-sm uppercase tracking-widest text-secondary hover:text-primary transition-colors" href="#">@white_times</a></p></div></div><div class="lg:col-span-3 space-y-space-sm"><h4 class="font-label-lg text-label-lg uppercase tracking-[0.16em] text-primary">L'Édition Privée</h4><p class="font-body-sm text-body-sm text-on-surface-variant">Receive seasonal salon invitations, tasting dates, and styling journals.</p><div class="space-y-space-sm pt-space-xs"><div class="flex items-center bg-ivory-linen px-space-sm py-space-xs"><input class="w-full bg-transparent text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none" placeholder="Your email address" type="email"/><button class="font-label-sm text-label-sm uppercase tracking-widest text-primary hover:text-secondary shrink-0 pl-space-xs" type="button">Join</button></div><p class="font-label-sm text-label-sm text-outline tracking-wider">Discretion and intimacy guaranteed.</p></div></div></div><div class="mt-space-xl pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md"><p class="font-body-sm text-body-sm text-outline">© 2025 White Times Atelier. All delicate rights reserved.</p><div class="flex items-center gap-space-lg"><a class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="#">Legal Notice</a><a class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Charter</a><a class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="#">Bespoke Inquiries</a></div></div></div></footer></body></html>
